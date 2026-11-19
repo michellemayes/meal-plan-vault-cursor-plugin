@@ -1,0 +1,17 @@
+{
+  "name": "meal-plan-vault",
+  "owner": {
+    "name": "The Meal Plan Vault"
+  },
+  "metadata": {
+    "description": "The Meal Plan Vault plugin for Cursor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "meal-plan-vault",
+      "source": "./",
+      "description": "Household meal planning: recipes, weekly meal plans, and grocery lists for your AI agent."
+    }
+  ]
+}

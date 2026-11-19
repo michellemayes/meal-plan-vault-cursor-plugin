@@ -1,0 +1,15 @@
+{
+  "name": "meal-plan-vault",
+  "displayName": "The Meal Plan Vault",
+  "version": "1.0.0",
+  "description": "Household meal planning: recipes, weekly meal plans, and grocery lists for your AI agent.",
+  "author": {
+    "name": "The Meal Plan Vault",
+    "url": "https://www.mealplanvault.com"
+  },
+  "homepage": "https://www.mealplanvault.com/agents",
+  "repository": "https://github.com/michellemayes/meal-plan-vault-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["meal-planning", "recipes", "grocery-list", "meal-prep", "pantry", "mcp"],
+  "logo": "assets/logo.svg"
+}

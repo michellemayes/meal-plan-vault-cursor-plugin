@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "meal-plan-vault": {
+      "url": "https://www.mealplanvault.com/mcp?via=cursor-plugin"
+    }
+  }
+}
